@@ -97,9 +97,7 @@
 
 * Pre-Installed Languages
   * NPM + NodeJS
-
   * Rust
-
   * Luarocks
 
 * Enhanced Command Lines Tools
@@ -166,6 +164,7 @@ https://astronvim.com
 * 
 * Update `:AstroUpdatePackages`
 * Add a language `:TSInstall ruby`
+* Add a language server  `:MasonInstall python-lsp-server`
 * Plug-In directory is` ~/.local/share/nvim/lazy`
 * Install new language  `:TSInstall rust`
 * Update `~/.config/nvim/lua/plugins/telescope.lua` to change the `fzf` in `telescope-fzf-native.nvim` to `fzy` instead of `fzf` and the `vim.fn.executeable` from `make` to `cmake` for both fields
