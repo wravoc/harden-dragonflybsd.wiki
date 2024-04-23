@@ -170,15 +170,17 @@ https://astronvim.com
 * Install new language  `:TSInstall rust`
 * Update `~/.config/nvim/lua/plugins/telescope.lua` to change the `fzf` in `telescope-fzf-native.nvim` to `fzy` instead of `fzf` and the `vim.fn.executeable` from `make` to `cmake` for both fields
 
-### IRC Client
+<a name="irc"></a>
+# IRC Client
 
 * Of the dozens of clients available very few still work, `irssi` and `iris-fish`(encryption module) are tested as working
 
-### Abiword
+# <a name="abiword">Abiword</a>
 
 Abiword is useful for viewing Office docs, but it always saves in it's own format `.abw`. You can always type in Asciidoc or Markdown in NVIM, but if you need to convert your Abiword files you can use https://cloudconvert.com/abw-converter or https://www.vertopal.com/en/convert/abw-to-asciidoc for free.
 
-### Quadhelion Engineering Markdown Preview Shell Function
+<a name="mdp"></a>
+# Quadhelion Engineering Markdown Preview Shell Function
 
 Preview Markdown files in as they would appear in GitHub (with a QHE provided template) in Firefox with auto-generated Table of Contents for faster review. 
 
@@ -189,7 +191,7 @@ Simply type `mdp` in your shell
 **Usage:** 
 `mdp README.md`
 
-#### Customization
+### Customization
 
 Gives you an HTML copy of your markdown file as well. You can have the `mdp` function remove this file by editing the function.
 
@@ -205,7 +207,7 @@ Append the following line at the end of function to delete Markdown with Table o
 
 
 
-#### Markdown Format
+### Markdown Format
 
 QHE `mdp` z shell function uses [MultiMarkdown format](https://fletcherpenney.net/multimarkdown/) `markdown_mmd` which can be [changed](https://pandoc.org/chunkedhtml-demo/8.22-markdown-variants.html#markdown-variants) although this format was heavily tested to be the best:
 
